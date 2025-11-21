@@ -9,3 +9,14 @@
     import 'relative/path/to/stylesheet.scss';
 
 */
+/* index.css */
+body {
+  font-family: 'Helvetica Neue', sans-serif;
+  background: #f7f7f7;
+  margin: 0;
+}
+
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+}
